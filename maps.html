@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Explore VALORANT tactical maps with official game artwork, overhead layouts and field notes.">
+    <meta name="theme-color" content="#10151b">
+    <title>Maps — VALORANT Field Guide</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Barlow+Condensed:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a><div class="scroll-progress" aria-hidden="true"><span></span></div>
+    <header class="site-header"><nav class="nav shell" aria-label="Main navigation">
+        <a class="brand" href="index.html" aria-label="VALORANT Field Guide home"><span class="brand-mark" aria-hidden="true">V</span><span>VALORANT <small>FIELD GUIDE</small></span></a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+        <ul class="nav-links" id="nav-links"><li><a href="index.html#intel">Game intel</a></li><li><a href="gameplay.html">How to play</a></li><li><a href="agents.html">Agents</a></li><li><a class="active" href="maps.html">Maps</a></li><li><a class="intro-replay" href="#intro">Replay intro</a></li><li><a class="nav-cta" href="https://playvalorant.com/en-us/maps/" target="_blank" rel="noopener noreferrer">Official maps <span aria-hidden="true">↗</span></a></li></ul>
+    </nav></header>
+    <main id="main">
+        <section class="directory-hero map-directory-hero shell">
+            <div><p class="eyebrow">FIELD MANUAL / 03 — THE BATTLEFIELD</p><h1>KNOW THE<br><span>GROUND.</span></h1><p>Every map asks a different question. Learn the routes, watch the angles and find a way to turn the battlefield into your advantage.</p><div class="map-feature-facts"><span>TACTICAL MAP CATALOG</span><span>ROTATING COMPETITIVE POOL</span></div></div>
+            <div class="directory-hero-art"><img src="images/maps/lotus-splash.jpg" alt="VALORANT Lotus map artwork"><div class="directory-hero-plan"><img src="images/maps/lotus-layout.png" alt="Lotus overhead tactical layout"><span>LOTUS / MAP FILE</span></div></div>
+        </section>
+        <section class="map-section directory-map-section" id="main-map-directory">
+            <div class="shell">
+                <div class="section-heading"><div><p class="eyebrow">01 / TACTICAL MAP CATALOG</p><h2>ALL MAPS<span class="heading-period">.</span></h2></div><p class="section-intro">Browse tactical map layouts and notes. The ranked map pool rotates over time and by region, so this catalog is not a live queue list.</p></div>
+                <p class="directory-status" id="map-status" role="status" aria-live="polite">Loading map intel…</p>
+                <div class="map-grid" id="map-grid"></div>
+                <div class="load-error" id="map-error" hidden><p>Map intel could not be loaded. Check your connection and try again.</p><button class="button button-outline retry-button" type="button" data-retry="maps">Try again</button><a href="https://playvalorant.com/en-us/maps/" target="_blank" rel="noopener noreferrer">Open the official maps page ↗</a></div>
+                <p class="data-note">Map artwork, layouts and descriptions are sourced from the VALORANT community data API. Riot Games owns the game and artwork.</p>
+            </div>
+        </section>
+        <section class="guide-next shell"><p class="eyebrow">NEXT / ROUND PROTOCOL</p><h2>PLAN THE PLAY.</h2><a class="button button-primary" href="gameplay.html">Learn how to play ↗</a></section>
+    </main>
+    <footer class="site-footer"><div class="shell footer-inner"><a class="brand footer-brand" href="index.html"><span class="brand-mark" aria-hidden="true">V</span><span>VALORANT <small>FIELD GUIDE</small></span></a><p>Fan-made by Thed Justine J. Cadiz. VALORANT and its artwork belong to Riot Games. This unofficial project is not endorsed or sponsored by Riot Games.</p><a class="back-top" href="index.html">BACK HOME ↑</a></div></footer>
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Browse VALORANT's playable agent roster, filter by role, and open ability dossiers.">
+    <meta name="theme-color" content="#10151b">
+    <title>Agents — VALORANT Field Guide</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://media.valorant-api.com">
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Barlow+Condensed:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a><div class="scroll-progress" aria-hidden="true"><span></span></div>
+    <header class="site-header"><nav class="nav shell" aria-label="Main navigation">
+        <a class="brand" href="index.html" aria-label="VALORANT Field Guide home"><span class="brand-mark" aria-hidden="true">V</span><span>VALORANT <small>FIELD GUIDE</small></span></a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+        <ul class="nav-links" id="nav-links"><li><a href="index.html#intel">Game intel</a></li><li><a href="gameplay.html">How to play</a></li><li><a class="active" href="agents.html">Agents</a></li><li><a href="maps.html">Maps</a></li><li><a class="intro-replay" href="#intro">Replay intro</a></li><li><a class="nav-cta" href="https://playvalorant.com/en-us/agents/" target="_blank" rel="noopener noreferrer">Official agents <span aria-hidden="true">↗</span></a></li></ul>
+    </nav></header>
+    <main id="main">
+        <section class="directory-hero shell">
+            <div><p class="eyebrow">FIELD MANUAL / 02 — THE ROSTER</p><h1>CHOOSE YOUR<br><span>AGENT.</span></h1><p>Four roles. A full roster of distinct playstyles. Find the agent whose utility fits your plan, then build a lineup that works together.</p></div>
+            <div class="directory-hero-art"><img src="images/agents/reyna.png" alt="Reyna VALORANT agent artwork"><span>AGENT PROFILE / REYNA</span></div>
+        </section>
+        <section class="section shell directory-page">
+            <div class="section-heading"><div><p class="eyebrow">01 / LIVE PLAYABLE ROSTER</p><h2>YOUR AGENTS<span class="heading-period">.</span></h2></div><p class="section-intro">Search the live roster, filter by role, and expand any card to read that agent’s ability details.</p></div>
+            <div class="role-strip" aria-label="Agent role overview">
+                <div><span class="role-index">01</span><strong>Duelist</strong><p>Take first contact and make space.</p></div><div><span class="role-index">02</span><strong>Initiator</strong><p>Scout and disrupt contested ground.</p></div><div><span class="role-index">03</span><strong>Controller</strong><p>Shape sightlines with area control.</p></div><div><span class="role-index">04</span><strong>Sentinel</strong><p>Anchor sites and watch the flank.</p></div>
+            </div>
+            <div class="directory-tools">
+                <div class="filters" role="group" aria-label="Filter agents by role">
+                    <button class="filter-btn is-active" type="button" data-filter="all" aria-pressed="true">All agents</button><button class="filter-btn" type="button" data-filter="duelist" aria-pressed="false">Duelist</button><button class="filter-btn" type="button" data-filter="initiator" aria-pressed="false">Initiator</button><button class="filter-btn" type="button" data-filter="controller" aria-pressed="false">Controller</button><button class="filter-btn" type="button" data-filter="sentinel" aria-pressed="false">Sentinel</button>
+                </div>
+                <label class="search-box"><span class="visually-hidden">Search agents</span><span aria-hidden="true">⌕</span><input id="agent-search" type="search" placeholder="Search agents…" autocomplete="off"></label>
+            </div>
+            <p class="directory-status" id="agent-status" role="status" aria-live="polite">Connecting to the live agent directory…</p>
+            <div class="agent-grid" id="agent-grid"></div>
+            <div class="load-error" id="agent-error" hidden><p>The live agent directory could not be loaded. Check your connection and try again.</p><button class="button button-outline retry-button" type="button" data-retry="agents">Try again</button><a href="https://playvalorant.com/en-us/agents/" target="_blank" rel="noopener noreferrer">Open the official agents page ↗</a></div>
+            <p class="data-note">Agent portraits, descriptions and ability data load from the VALORANT community data API. Riot Games owns the game and artwork. Data may vary by patch.</p>
+        </section>
+        <section class="guide-next shell"><p class="eyebrow">NEXT / STUDY THE GROUND</p><h2>LEARN YOUR MAPS.</h2><a class="button button-primary" href="maps.html">Explore the maps ↗</a></section>
+    </main>
+    <footer class="site-footer"><div class="shell footer-inner"><a class="brand footer-brand" href="index.html"><span class="brand-mark" aria-hidden="true">V</span><span>VALORANT <small>FIELD GUIDE</small></span></a><p>Fan-made by Thed Justine J. Cadiz. VALORANT and its artwork belong to Riot Games. This unofficial project is not endorsed or sponsored by Riot Games.</p><a class="back-top" href="index.html">BACK HOME ↑</a></div></footer>
+    <script src="js/script.js"></script>
+</body>
+</html>
